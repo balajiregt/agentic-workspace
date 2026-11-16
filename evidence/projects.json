@@ -211,10 +211,10 @@
       "nativeEvidence": [
         {
           "name": "mutation-campaign",
-          "description": "Behavioral mutation campaign: reviewed faults run against the suite in disposable copies",
+          "description": "Behavioral mutation campaign on CRM-Scale: reviewed faults run against the full suite in disposable copies",
           "reader": "mutation-campaign",
-          "glob": "artifacts/validation-demo/mutations/*/campaign.json",
-          "refreshCommand": "cd qa/playwright-agent && npm run mutation -- run --config examples/validation-demo/mutation.config.json --allow-run"
+          "glob": "artifacts/crm-scale-mutations/*/campaign.json",
+          "refreshCommand": "cd qa/playwright-agent && npm run mutation -- run --config examples/crm-scale/mutation/mutation.config.json --allow-run"
         },
         {
           "name": "evaluation-report",
