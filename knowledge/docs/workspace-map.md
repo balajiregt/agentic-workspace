@@ -61,7 +61,8 @@ agentic-workspace/
 │   └── ui-automation/
 │       └── role-aware-mockserver/ [repo]  — UI app, mockserver and Playwright tests
 ├── labs/
-│   └── kafka-test-project/        [repo]  — Kafka and event-quality lab
+│   ├── kafka-test-project/        [repo]  — Kafka and event-quality lab
+│   └── delphi-desktop-lab/        [repo]  — Delphi desktop automation practice (HeidiSQL)
 ├── agent-system/
 │   ├── skills/                            — canonical task workflows
 │   └── local-agents/                      — Pi and llama.cpp fallback setup and launchers
@@ -144,6 +145,7 @@ additional API-test copy under the outer QA category. See the
 | Choose project and task | [Project workflow](project-workflow.md) |
 | API services and tests | [Microservices instructions](../../services/microservices/AGENTS.md) |
 | Event quality lab | [Kafka project](../../labs/kafka-test-project/README.md) |
+| Desktop automation lab | [Delphi desktop lab](../../labs/delphi-desktop-lab/README.md) |
 | Playwright Agent | [Project instructions](<../../qa/playwright-agent/AGENTS.md>) |
 | Role-aware UI automation | [Mockserver instructions](../../qa/ui-automation/role-aware-mockserver/AGENTS.md) |
 | Acceptance and mutation evidence | [Playwright Agent quality tools](<../../qa/playwright-agent/quality/README.md>) |

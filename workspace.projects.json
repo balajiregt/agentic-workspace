@@ -200,6 +200,21 @@
       }
     },
     {
+      "id": "delphi-desktop-lab",
+      "name": "Delphi desktop automation lab",
+      "path": "labs/delphi-desktop-lab",
+      "group": "labs",
+      "domain": "quality-engineering",
+      "kind": "lab",
+      "status": "experimental",
+      "purpose": "Practice automating a Delphi VCL Windows app (HeidiSQL) with Robot Framework, FlaUI and pywinauto; spike tool and database-verified tests",
+      "repository": {
+        "remote": "github.com/balajiregt/delphi-desktop-lab",
+        "visibility": "private",
+        "nested": true
+      }
+    },
+    {
       "id": "evidence",
       "name": "Workspace evidence",
       "path": "evidence",
